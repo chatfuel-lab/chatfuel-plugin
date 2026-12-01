@@ -1,0 +1,15 @@
+{
+  "name": "chatfuel",
+  "description": "Chatfuel's official plugin: the Chatfuel connector and guided use cases for Instagram, WhatsApp, Messenger and TikTok DMs.",
+  "owner": {
+    "name": "Chatfuel",
+    "url": "https://chatfuel.com"
+  },
+  "plugins": [
+    {
+      "name": "chatfuel",
+      "source": "./",
+      "description": "The official Chatfuel connector plus guided use cases for Instagram, WhatsApp, Messenger and TikTok DMs."
+    }
+  ]
+}

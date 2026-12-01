@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "chatfuel",
+  "version": "1.0.0",
+  "description": "Run Chatfuel's AI assistant for Instagram, WhatsApp, Messenger and TikTok DMs from your chat: the official Chatfuel connector plus guided use cases for answering chats, comment-to-DM funnels, selling, bookings, ads and reports.",
+  "author": {
+    "name": "Chatfuel",
+    "url": "https://chatfuel.com"
+  },
+  "homepage": "https://chatfuel.com/mcp",
+  "repository": "https://github.com/chatfuel-lab/chatfuel-plugin",
+  "license": "MIT",
+  "keywords": ["chatfuel", "instagram", "whatsapp", "messenger", "tiktok", "dm", "comments", "chatbot", "customer-support", "sales"],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://chatfuel.com/docs/mcp/how-to-connect-chatfuel-to-ai-assistants-with-mcp",
+  "supportUrl": "https://chatfuel.com/docs/",
+  "privacyPolicyUrl": "https://chatfuel.com/privacy-policy",
+  "termsOfServiceUrl": "https://chatfuel.com/terms-of-use"
+}
