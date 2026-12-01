@@ -11,7 +11,7 @@
   "repository": "https://github.com/chatfuel-lab/chatfuel-plugin",
   "license": "MIT",
   "keywords": ["chatfuel", "instagram", "whatsapp", "messenger", "tiktok", "dm", "comments", "chatbot", "customer-support", "sales"],
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://chatfuel.com/docs/mcp/how-to-connect-chatfuel-to-ai-assistants-with-mcp",
   "supportUrl": "https://chatfuel.com/docs/",
   "privacyPolicyUrl": "https://chatfuel.com/privacy-policy",
