@@ -18,9 +18,9 @@ Use cases for appointments booked in the chat and calls that start with a brief.
 
 | Use case | What it does | The user might say |
 | --- | --- | --- |
-| [WhatsApp booking](references/whatsapp-booking.md) | Book clients on WhatsApp when you're busy. Versions: Clinic assistant, Salon bookings. | I lose clients because I answer WhatsApp too late. |
+| [WhatsApp booking](references/whatsapp-booking.md) | Book clients on WhatsApp when you're busy. Versions: Salon bookings. | I lose clients because I answer WhatsApp too late. |
 | [Bookings in DMs](references/dm-booking.md) | Take bookings in your Instagram DMs. Versions: Quotes for home services. | People ask me for a slot in my DMs and I answer when the day is already gone. |
-| [Reel to calls](references/reel-to-calls.md) | Get calls from your Reel. Versions: Booking link for CALL, Coaching spots, Calls from DMs, Treatment promo, Property viewings, Empty tables, Demo, then a call. | I want people who comment on my Reel to book a call with me. |
+| [Reel to calls](references/reel-to-calls.md) | Get calls from your Reel. Versions: Booking link for CALL, Coaching spots, Calls from DMs, Property viewings, Empty tables, Demo, then a call. | I want people who comment on my Reel to book a call with me. |
 | [Quiz to consultation](references/quiz-to-call.md) | Run a quiz in DMs and book the paid consultation. Versions: Quiz results. | Run a quiz in DMs and book the paid consultation |
 | [Calendly: who booked](references/calendly-who-booked.md) | See who got your Calendly link and never booked. | I send my Calendly link in DMs and I never know who actually booked. |
 | [Before each call](references/before-each-call.md) | See what each person wrote in DMs before your call. | I get on calls without remembering what the person wrote to me in DMs. |

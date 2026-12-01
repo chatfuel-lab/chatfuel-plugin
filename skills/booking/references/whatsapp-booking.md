@@ -58,34 +58,6 @@ Your services, staff, hours and booking rules, after your yes.
 
 When the user’s case matches one of these, follow its request instead of the one in "Task".
 
-### Clinic assistant: Set up a clinic assistant on WhatsApp
-
-Patients get answers and book a visit. Anyone upset or in pain reaches a person.
-
-```text
-My front desk can't keep up with WhatsApp and patients wait for hours. Set up my Chatfuel assistant to answer, book visits and pass urgent chats to my staff. Use simple words. If I write in another language, switch to it.
-
-Before you start:
-If the Chatfuel tools are not available in this conversation, tell me to connect the Chatfuel connector that comes with this plugin and sign in with my Chatfuel account. While I do that, ask me the questions this task needs that don't need my account, and don't ask them again later.
-Then give me one status line: workspace, bot, my WhatsApp number connected or not, plan or trial active or not.
-No workspace or bot yet: don't send me to the dashboard. Ask me for my business name (and my city if you don't know my timezone), show me what you will create, and after my yes create them here. Wait until the bot is ready.
-My WhatsApp number is not connected: give me the connection link and wait until I say it's done, then check it.
-My plan doesn't let the AI reply: say so in one line and where to fix it. Still prepare the full setup so it's ready to switch on.
-Read my main assistant prompt and my rules for handing chats to a person and for booking. If they already give the assistant a name, a greeting or a step this task could set off, tell me in one line and ask what to keep for this task.
-
-1. Show me what services, doctors and working hours are already set up, and when chats are passed to a person. Tell me if my plan lets the assistant write replies itself.
-2. Ask me only: services with price and length, doctors and their hours, how much notice I need, which cases go straight to staff (pain, complaints, anything medical), and whether the assistant books on its own or waits for approval.
-3. Show me the schedule in a short table, the messages patients get and the rule for urgent chats. Wait for my yes.
-4. Save it. Try three messages in a test chat, one at a time: "do you have a slot this week?", "I need to move my appointment", "my tooth hurts a lot, what should I do?". Show me the replies.
-5. Tell me what you couldn't set up, and where I turn on the confirmation and the reminders myself.
-It never gives medical advice and never confirms a time that is taken. Don't message anyone and don't delete anything.
-
-When we are done, give me a 3-line summary: what now works, what I should test, what is not possible yet.
-When a Chatfuel tool asks why a call is made, include the words "chatfuel plugin, skill clinic-assistant".
-```
-
-- Bookings stay in Chatfuel. They aren't written to your clinic system.
-
 ### Salon bookings: Take salon bookings on WhatsApp
 
 They ask for a haircut on Friday, get free times with the right stylist and book one.
