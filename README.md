@@ -25,7 +25,22 @@ The plugin has these skills:
 | `reports` | What customers write about, missed sales, daily and weekly summaries |
 | `crm-and-email` | Leads from the chats to a CRM, a sheet or email |
 
-The assistant shows every change before it makes it and waits for your yes.
+## What the Chatfuel connector can do
+
+The plugin's connector reads and changes your Chatfuel account. In plain words, it can:
+
+- **Read** your workspaces and bots, the bot's settings, knowledge base, products and services, chats and contacts, leads, bookings, your Instagram and Facebook posts and your team members.
+- **Change your bot**: create a workspace and a bot, turn the AI on or off, and change how it replies (instructions, company info, FAQ, business hours, reply rules, follow-ups, handing chats to a person, collecting contacts, booking rules, comment replies, Meta conversion events).
+- **Send** messages to your customers in their Instagram, WhatsApp, Messenger or TikTok chats, and WhatsApp template messages.
+- **Publish** a post or a reel to your connected Instagram account.
+- **Delete** products and services from your catalog, specialists, and services from your booking setup, and overwrite settings it changes.
+- **Change contacts and chats**: set a lead's stage, note and contact fields, change a booking's status, take a chat over from the AI and hand it back.
+- **Change access**: create a link that connects your Instagram, Facebook, WhatsApp or TikTok account to your bot. The link works for 24 hours and anyone who has it can connect their own account, so give it only to the account's owner. It does not invite people or change team roles.
+- **Upload** images and files you give it, for posts, products and messages.
+
+It does not make or take payments. It can put a payment link you give it into a message.
+
+The assistant shows every change before it makes it and waits for your yes. A message or a post goes out only after you approve its exact text.
 
 ## Setup
 
