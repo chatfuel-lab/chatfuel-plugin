@@ -23,7 +23,7 @@ Read `get_playbook` with the domain `setup` and follow its onboarding:
 
 - Pick the bot. With several bots, ask which one; never guess.
 - No workspace or bot yet: ask for the business name (and the city, for the timezone), show what you will create, and create it here only after the user's yes. Wait until `get_bot` says the bot is ready.
-- No connected channel: give the connection link from `create_connection_link` and wait until the user says it is connected, then check.
+- For a channel the user wants to connect, open `get_playbook` with `name: "connect-channel"`. Use the selected bot ID to give the dashboard settings page. Wait for the user to connect their account there, then check the channel with `get_bot`.
 - Check whether the AI can reply (`diagnose_bot`). If the plan does not let it reply, say so in one line and carry on.
 
 Before any change, show exactly what will change and wait for an explicit yes.

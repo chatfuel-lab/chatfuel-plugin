@@ -4,7 +4,7 @@ A Reel can take off overnight. Check before you post that every comment gets one
 
 Works on: Instagram.
 It changes the Chatfuel setup, and only after the user’s yes.
-Before you start, read `get_playbook` with the domain `channels`.
+Before you start, open the `comment-replies` playbook with `get_playbook`.
 
 ## Task
 
@@ -37,10 +37,10 @@ When a Chatfuel tool asks why a call is made, include the words "chatfuel plugin
 
 1. Check the setup: account, switches, plan, what replies to comments now. Tools: `get_bot`, `diagnose_bot`, `get_comment_automations`, `list_posts`.
 2. Show the word, the caption, a comment to pin, the reply, the DM and the bio line with tagged links. Wait for the user’s yes.
-3. Turn the reply on for that word. Tools: `create_comment_automation`, `configure_comment_targeting`, `configure_public_reply`, `configure_private_reply`, `set_automation_enabled`.
+3. Use `create_automation` with `InstagramPostComments` to create the rule off. Set the agreed exact keyword with `configure_automation_targeting` and save both texts with `configure_public_reply` and `configure_private_reply`. Follow `comment-replies` to verify the saved rule before calling `set_automation_enabled`.
 4. Comment the word under an old post from a second account. The user’s turn: wait until they say it is done.
 5. Post the Reel, change the bio link, pin your comment. The user’s turn: wait until they say it is done.
-6. Limit the reply to the new Reel. Tools: `list_posts`, `configure_comment_targeting`. Wait for the user’s yes.
+6. Find the new Reel with `list_posts`. After the user’s yes, set its post ID on the same automation with `configure_automation_targeting` and check the saved rule with `get_comment_automations`.
 
 ## What the user gets
 

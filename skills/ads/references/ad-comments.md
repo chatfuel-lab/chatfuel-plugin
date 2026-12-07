@@ -4,6 +4,7 @@ You pay for every comment on an ad. Each one gets a reply under it and a DM that
 
 Works on: Instagram.
 It changes the Chatfuel setup, and only after the user’s yes.
+Before you start, open the `comment-replies` playbook with `get_playbook`.
 
 ## Task
 
@@ -20,10 +21,10 @@ My Instagram account is not connected: give me the connection link and wait unti
 My plan doesn't let the AI reply: say so in one line and where to fix it. Still prepare the full setup so it's ready to switch on.
 Read my main assistant prompt and my rules for handing chats to a person and for booking. If they already give the assistant a name, a greeting or a step this task could set off, tell me in one line and ask what to keep for this task.
 
-1. Show me whether comments under my ads get a reply now and what it says. Tell me if my plan lets the assistant write replies itself.
-2. Ask me only: what my ads sell, the reply under the comment, what the DM says and asks, and the link to send.
-3. Write the reply under the comment and the DM. Tell me that it covers all my ads, not one. Tell me what else this changes: whether other comments keep getting replies and whether the assistant starts answering my DMs. Wait for my yes.
-4. Save it and turn it on. Comments under ads can't be tried in a test chat, so tell me how to check it with a real comment on an ad.
+1. Show me the ad posts you can find and whether they get a reply now. Tell me if my plan lets the assistant write replies itself.
+2. Ask me which ad posts to cover, what my ads sell, what the public reply and the DM should say, and what link to send.
+3. Write the public reply and the DM. Show which ad posts it will cover, whether other comments keep getting replies, and whether the assistant starts answering my DMs. Wait for my yes.
+4. Save it for the agreed ad posts and turn it on only after checking the saved settings. Then tell me how to verify it with a real comment.
 5. Tell me what to check tomorrow.
 Never state a price or an offer I didn't give you. Don't message anyone. Don't change anything that already works without asking me.
 
@@ -33,19 +34,19 @@ When a Chatfuel tool asks why a call is made, include the words "chatfuel plugin
 
 ## Steps
 
-1. Read whether ad comments get a reply now. Tools: `get_comment_automations`.
-2. Show the reply under the comment and the DM. Wait for the user’s yes.
-3. Turn on replies to ad comments. Tools: `configure_comment_targeting`, `configure_public_reply`, `configure_private_reply`, `set_automation_enabled`.
+1. Check with `get_bot` that Instagram is connected. Use `list_posts` with `kind: "ads"` to find the Instagram media IDs, then read the current rules with `get_comment_automations`.
+2. Confirm the ad posts, public reply and DM with the user. Get their yes before saving.
+3. Use `create_automation` with `InstagramPostComments` to create the rule off, or reuse an existing custom for exactly those ad posts. Use `configure_automation_targeting` with the selected media IDs in `postIDs`. Save the replies with `configure_public_reply` and `configure_private_reply`. Follow `comment-replies` to verify the saved rule before calling `set_automation_enabled`.
 4. Comment on your own ad from a second account. The user’s turn: wait until they say it is done.
 
 ## What the user gets
 
-The reply and the DM for comments under all your ads, turned on, and how to check with a real comment on an ad.
+The reply and the DM for the agreed ad posts, plus a live check with a real comment.
 
 ## What it changes
 
-Replies to comments under all your ads, after your yes.
+Replies to comments on the ad posts you approved.
 
 ## Limits
 
-- One rule covers comments under all your ads. Choosing single ads is done in the Chatfuel dashboard.
+- The rule covers the Instagram ad posts you select. If an ad has no available media ID, leave it out and tell the user. New ad posts need to be added to the rule.

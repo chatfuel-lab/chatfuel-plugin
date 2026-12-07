@@ -4,6 +4,7 @@ The simplest funnel: one reel, one word, one link. Set up on that reel only, so 
 
 Works on: Instagram.
 It changes the Chatfuel setup, and only after the user’s yes.
+Before you start, open the `comment-replies` playbook with `get_playbook`.
 
 ## Task
 
@@ -31,7 +32,7 @@ When a Chatfuel tool asks why a call is made, include the words "chatfuel plugin
 1. List your reels. Tools: `list_posts`.
 2. Check what already replies there. Tools: `get_comment_automations`.
 3. Show keyword, reply and DM. Wait for the user’s yes.
-4. Turn it on for that reel only. Tools: `create_comment_automation`, `configure_comment_targeting`, `configure_public_reply`, `configure_private_reply`.
+4. Use `create_automation` with `InstagramPostComments` to create the rule off, or reuse an existing custom for that Reel only. Set the selected post ID and keyword with `configure_automation_targeting`, then save the agreed texts with `configure_public_reply` and `configure_private_reply`. Follow `comment-replies` to verify targeting and replies with `get_comment_automations` before calling `set_automation_enabled`.
 5. Test with a real comment. The user’s turn: wait until they say it is done.
 
 ## What the user gets
