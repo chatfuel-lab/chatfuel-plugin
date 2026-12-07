@@ -4,7 +4,7 @@ Not every commenter should get your calendar. Two questions in the DM show who f
 
 Works on: Instagram.
 It changes the Chatfuel setup, and only after the user’s yes.
-Before you start, read `get_playbook` with the domain `channels`.
+Before you start, open the `comment-replies` playbook with `get_playbook`.
 
 ## Task
 
@@ -37,9 +37,9 @@ When a Chatfuel tool asks why a call is made, include the words "chatfuel plugin
 
 1. List your posts and what replies there now. Tools: `list_posts`, `get_comment_automations`.
 2. Show the reply, the DM with your questions, the booking message and the reminders. Wait for the user’s yes.
-3. Turn it on for that Reel only. Tools: `create_comment_automation`, `configure_comment_targeting`, `configure_public_reply`, `configure_private_reply`, `set_automation_enabled`, `set_instructions`.
+3. Use `create_automation` with `InstagramPostComments` to create the rule off, or reuse an existing custom for that Reel only. Set the Reel ID and keyword with `configure_automation_targeting`, save the agreed texts with `configure_public_reply` and `configure_private_reply`, and save the agreed AI instruction with `set_instructions`. Follow `comment-replies` to verify the saved rule before calling `set_automation_enabled`.
 4. Turn on reminders if you want them. Tools: `configure_follow_ups`. Wait for the user’s yes.
-5. Test the first reply to three people. Tools: `test_reply`.
+5. Start three sandbox chats with the saved comment automation using `test_comment_reply`. In each chat, continue with a `message` action using the conversation ID returned by the comment test. Show the replies to a good fit, a bad fit and a price question.
 6. Comment the word from a second account. The user’s turn: wait until they say it is done.
 
 ## What the user gets

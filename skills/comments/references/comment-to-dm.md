@@ -4,7 +4,7 @@ Most comment-to-DM funnels stop at the link. This one asks one question after it
 
 Works on: Instagram.
 It changes the Chatfuel setup, and only after the user’s yes.
-Before you start, read `get_playbook` with the domain `channels`.
+Before you start, open the `comment-replies` playbook with `get_playbook`.
 
 ## Task
 
@@ -23,7 +23,7 @@ Read my main assistant prompt and my rules for handing chats to a person and for
 
 1. List my recent Instagram posts and what already replies to comments on them. Then ask me everything in one message: the post, the word people comment, the link or file I promised, one question to ask, one offer to make. Suggest a word and a question based on the post so I can just say ok.
 2. Show me the full setup before saving anything: the keyword, a short public reply, the DM with my link and my question, and the instruction that tells the AI to make my offer once after the person answers. Tell me what else this turns on or off for my other comments and DMs.
-3. After my yes, turn it on for that post only. Run a preview with a sample comment and show me the DM. The preview doesn't show the public reply and answers any comment, with the word or without, so those two are checked live. then test the AI's answer to a sample reply. Then tell me to comment the word from a second account to check it live.
+3. After my yes, turn it on for that post only. Run a preview with a sample comment and show me the DM. Show the public reply if the preview returns one. Check the keyword and delivery with a real comment. Then test the AI's answer to a sample reply in the same sandbox chat. Then tell me to comment the word from a second account to check it live.
 Tell me plainly what Chatfuel can't do here yet, for example checking that the person follows me before sending the link. Do not change anything without my yes.
 If my post isn't in the list or comes without an id, say so and offer one exact word on all my posts instead.
 
@@ -33,11 +33,11 @@ When a Chatfuel tool asks why a call is made, include the words "chatfuel plugin
 
 ## Steps
 
-1. Check your account, or set it up here. Tools: `diagnose_bot`, `create_bot`, `create_connection_link`.
+1. Check the selected bot with `diagnose_bot`. If there is no bot yet, follow `getting-started`. If Instagram needs connecting, open `connect-channel` with `get_playbook`, give the bot’s dashboard settings page, then check after the user says they connected it.
 2. List your posts and what replies there now. Tools: `list_posts`, `get_comment_automations`.
 3. Show keyword, public reply, DM, question and offer. Wait for the user’s yes.
 4. Turn it on for that post only. Tools: `setup_comment_replies`, `set_instructions`.
-5. Preview a sample comment and the AI's next answer. Tools: `test_instagram_comment_reply`, `test_reply`.
+5. Preview the saved automation with `test_comment_reply` and a `comment` action. Use the returned sandbox conversation ID in a `message` action of the same tool to test the AI’s next answer.
 6. Comment the word from a second account. The user’s turn: wait until they say it is done.
 
 ## What the user gets
